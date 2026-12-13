@@ -1,7 +1,7 @@
 export const dashboard = {
   "name": "HR",
-  "subtitle": "Human Resources Management",
-  "description": "Manage employees, attendance, leave, and hiring.",
+  "subtitle": "Human Resources Management vesrsion 1",
+  "description": "Manage employees data , attendance, leave, and hiring.",
   "stats": [
     [
       "Total Employees",
